@@ -12,6 +12,11 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/fortknoxx-it/threat-hunting-scenario-tor)**
 
+## 🚨 Windows 11 STIG Remediation Report
+
+- **[Windows 11 STIG Remediation Report](https://github.com/fortknoxx-it/windows11-stig-remediation)**
+  
+
 <hr/>
 
 ## 🤳 Connect With Me
