@@ -15,6 +15,10 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 ## 🚨 Windows 11 STIG Remediation Report
 
 - **[Windows 11 STIG Remediation Report](https://github.com/fortknoxx-it/windows11-stig-remediation)**
+
+## 🚨 Live Hunt: Quartzfang AI Intrusion
+
+- **[Cybersecurity Live Hunt: Quartzfang AI Intrusion](https://github.com/fortknoxx-it/Cybersecurity-Hunt-Quartzfang-AI-Intrusion)**
   
 
 <hr/>
